@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern JS Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="calculator-container">
+        <div class="calculator-screen" id="screen">0</div>
+        
+        <div class="calculator-keys">
+            <button type="button" class="all-clear" value="all-clear">AC</button>
+            <button type="button" class="operator" value="/">÷</button>
+            <button type="button" class="operator" value="*">&times;</button>
+            
+            <button type="button" value="7">7</button>
+            <button type="button" value="8">8</button>
+            <button type="button" value="9">9</button>
+            <button type="button" class="operator" value="-">-</button>
+            
+            <button type="button" value="4">4</button>
+            <button type="button" value="5">5</button>
+            <button type="button" value="6">6</button>
+            <button type="button" class="operator" value="+">+</button>
+            
+            <button type="button" value="1">1</button>
+            <button type="button" value="2">2</button>
+            <button type="button" value="3">3</button>
+            <button type="button" class="equal-sign" value="=">=</button>
+            
+            <button type="button" class="zero-btn" value="0">0</button>
+            <button type="button" value=".">.</button>
+        </div>
+    </main>
+
+    <section class="user-guide">
+        <h2>User Guide</h2>
+        <p>This calculator performs standard arithmetic operations.</p>
+        <ul>
+            <li><strong>Input:</strong> Click buttons or use your number pad.</li>
+            <li><strong>Operations:</strong> Supports Addition (+), Subtraction (-), Multiplication (&times;), and Division (÷).</li>
+            <li><strong>Clear:</strong> Press <strong>AC</strong> to reset the calculation.</li>
+            <li><strong>Equals:</strong> Press <strong>=</strong> to see the result.</li>
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
